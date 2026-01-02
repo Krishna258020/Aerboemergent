@@ -127,4 +127,4 @@ const VendorApp: React.FC = () => {
   );
 };
 
-export default App;
+export default VendorApp;
