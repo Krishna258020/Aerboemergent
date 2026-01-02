@@ -1,7 +1,7 @@
 
 import React, { useRef, useEffect } from 'react';
-import { Vendor, VendorStatus, PremiumTier } from '../types';
-import { Badge } from './ui/Badge';
+import { Vendor, VendorStatus, PremiumTier } from '@/types/types';
+import { Badge } from '@/components/ui/Badge';
 import { StarIcon, ChevronRightIcon } from './icons';
 
 interface VendorTableProps {

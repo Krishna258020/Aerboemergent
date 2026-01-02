@@ -1,5 +1,5 @@
 
-import { Vendor, VendorStatus, TrekStatus, Customer, Cancellation, Trek } from '../types';
+import { Vendor, VendorStatus, TrekStatus, Customer, Cancellation, Trek } from '@/types/types';
 
 export const getCredibilityBreakdown = (vendor: Vendor) => {
     // 1. Rating Score (R) - 60% Weight

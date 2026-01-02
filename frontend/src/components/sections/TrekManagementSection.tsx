@@ -1,8 +1,8 @@
 
 import React, { useState, useMemo } from 'react';
-import { Trek, TrekStatus } from '../../types';
-import { Badge } from '../ui/Badge';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
+import { Trek, TrekStatus } from '@/types/types';
+import { Badge } from '@/components/ui/Badge';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { SearchIcon, CalendarIcon, CheckCircleIcon, ClockIcon, XCircleIcon, MapPinIcon, EyeIcon } from '../icons';
 
 const getStatusBadge = (status: TrekStatus) => {

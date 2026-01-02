@@ -1,10 +1,10 @@
 
 import React, { useState, useMemo } from 'react';
 // Added PremiumTier to imports
-import { Vendor, Trek, PremiumTier } from '../types';
-import { Card, CardContent, CardHeader } from './ui/Card';
+import { Vendor, Trek, PremiumTier } from '@/types/types';
+import { Card, CardContent, CardHeader } from '@/components/ui/Card';
 import { MapPinIcon, UsersIcon, TrendingUpIcon, ArrowRightIcon, XCircleIcon, StarIcon, GlobeIcon } from './icons';
-import { Badge } from './ui/Badge';
+import { Badge } from '@/components/ui/Badge';
 
 interface SourceCityAnalyticsProps {
   vendors: Vendor[];

@@ -1,8 +1,8 @@
 
 import React, { useState, useMemo } from 'react';
-import { Cancellation, Trek } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { Cancellation, Trek } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { SearchIcon, EyeIcon, CalendarIcon } from '../icons';
 
 interface CancellationsSectionProps {

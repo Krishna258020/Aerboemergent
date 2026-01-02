@@ -1,5 +1,5 @@
 
-import { Cancellation, Trek, TrekStatus } from '../types';
+import { Cancellation, Trek, TrekStatus } from '@/types/types';
 
 const cancellationReasons = [
   'Heavy snowfall blocked the high passes, making the route inaccessible.',

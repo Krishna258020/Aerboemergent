@@ -1,8 +1,8 @@
 
 import React, { useState, useMemo } from 'react';
-import { Notification } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { Notification } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { BellIcon, SearchIcon, CalendarIcon, XCircleIcon, CheckCircleIcon, ArrowRightIcon } from '../icons';
 
 type NotificationTypeFilter = 'All' | Notification['type'];

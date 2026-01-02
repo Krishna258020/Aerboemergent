@@ -1,10 +1,10 @@
 
 import React from 'react';
-import { SupportTicket, Vendor } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { SupportTicket, Vendor } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { LifeBuoyIcon, ClockIcon } from '../icons';
-import { ToastType } from '../ui/Toast';
+import { ToastType } from '@/components/ui/Toast';
 
 const getTicketAge = (dateTime: string): string => {
     const ticketDate = new Date(dateTime);

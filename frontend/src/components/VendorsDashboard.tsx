@@ -1,9 +1,9 @@
 
 import React, { useState, useMemo } from 'react';
 // Added PremiumTier to imports
-import { Vendor, VendorStatus, PremiumTier } from '../types';
+import { Vendor, VendorStatus, PremiumTier } from '@/types/types';
 import { VendorTable } from './VendorTable';
-import { Card, CardContent } from './ui/Card';
+import { Card, CardContent } from '@/components/ui/Card';
 import { UsersIcon, CheckCircleIcon, PauseIcon, BanIcon, SearchIcon, AlertTriangleIcon, ListIcon, StarIcon, WalletIcon, MountainIcon, TrendingUpIcon } from './icons';
 
 interface VendorsDashboardProps {

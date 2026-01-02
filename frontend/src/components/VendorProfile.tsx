@@ -1,18 +1,18 @@
 
 import React, { useState } from 'react';
-import { Vendor } from '../types';
-import { ProfileSection } from './sections/ProfileSection';
-import { TrekRoutesSection } from './sections/TrekRoutesSection';
-import { TrekManagementSection } from './sections/TrekManagementSection';
-import { CancellationsSection } from './sections/CancellationsSection';
-import { SupportAndDisputesSection } from './sections/SupportAndDisputesSection';
-import { WalletSection } from './sections/WalletSection';
-import { CouponsSection } from './sections/CouponsSection';
-import { ReviewsSection } from './sections/ReviewsSection';
-import { NotificationSection } from './sections/NotificationSection';
-import { AuditTrailSection } from './sections/AuditTrailSection';
+import { Vendor } from '@/types/types';
+import { ProfileSection } from '@/components/sections/ProfileSection';
+import { TrekRoutesSection } from '@/components/sections/TrekRoutesSection';
+import { TrekManagementSection } from '@/components/sections/TrekManagementSection';
+import { CancellationsSection } from '@/components/sections/CancellationsSection';
+import { SupportAndDisputesSection } from '@/components/sections/SupportAndDisputesSection';
+import { WalletSection } from '@/components/sections/WalletSection';
+import { CouponsSection } from '@/components/sections/CouponsSection';
+import { ReviewsSection } from '@/components/sections/ReviewsSection';
+import { NotificationSection } from '@/components/sections/NotificationSection';
+import { AuditTrailSection } from '@/components/sections/AuditTrailSection';
 import { HomeIcon, ChevronRightIcon } from './icons';
-import { ToastType } from './ui/Toast';
+import { ToastType } from '@/components/ui/Toast';
 
 interface VendorProfileProps {
   vendor: Vendor;

@@ -1,9 +1,9 @@
 
 import React, { useState, useMemo } from 'react';
-import { TrekRouteSummary, Trek, TrekStatus } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
+import { TrekRouteSummary, Trek, TrekStatus } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { SearchIcon, XCircleIcon, EyeIcon, ChevronRightIcon } from '../icons';
-import { Badge } from '../ui/Badge';
+import { Badge } from '@/components/ui/Badge';
 
 interface TrekRoutesSectionProps {
   data: TrekRouteSummary;

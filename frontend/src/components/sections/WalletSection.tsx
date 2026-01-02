@@ -1,13 +1,13 @@
 
 import React, { useState, useMemo } from 'react';
-import { Wallet, Cancellation, Vendor, Trek, WithdrawalRequest, Dispute, TrekStatus } from '../../types';
-import { Card, CardContent } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { Wallet, Cancellation, Vendor, Trek, WithdrawalRequest, Dispute, TrekStatus } from '@/types/types';
+import { Card, CardContent } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { 
     SearchIcon, CalendarIcon, CheckCircleIcon, XCircleIcon, 
     ChevronRightIcon, TrendingUpIcon, TrendingDownIcon, EyeIcon 
 } from '../icons';
-import { ToastType } from '../ui/Toast';
+import { ToastType } from '@/components/ui/Toast';
 
 interface WalletSectionProps {
   wallet: Wallet;

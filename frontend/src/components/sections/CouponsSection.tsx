@@ -1,10 +1,10 @@
 
 import React, { useState, useMemo } from 'react';
-import { Vendor, Coupon, PremiumTier } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { Vendor, Coupon, PremiumTier } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { EyeIcon } from '../icons';
-import { ToastType } from '../ui/Toast';
+import { ToastType } from '@/components/ui/Toast';
 
 interface CouponsSectionProps {
     vendor: Vendor;

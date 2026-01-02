@@ -1,9 +1,9 @@
 
 import React, { useState, useMemo } from 'react';
-import { Dispute, Vendor } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
+import { Dispute, Vendor } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { AlertTriangleIcon, ClockIcon, ListIcon, CalendarIcon, CheckCircleIcon } from '../icons';
-import { ToastType } from '../ui/Toast';
+import { ToastType } from '@/components/ui/Toast';
 
 // Handle potentially undefined values for SLA calculations
 const getSlaColor = (lastUpdated: string | undefined, sla: string | undefined): string => {

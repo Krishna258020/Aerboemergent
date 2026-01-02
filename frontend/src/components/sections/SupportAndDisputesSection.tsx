@@ -1,8 +1,8 @@
 
 import React, { useState, useMemo } from 'react';
-import { Dispute, SupportTicket, Vendor } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { Dispute, SupportTicket, Vendor } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { EyeIcon } from '../icons';
 
 interface SupportAndDisputesSectionProps {

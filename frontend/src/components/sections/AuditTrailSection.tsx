@@ -1,10 +1,10 @@
 
 import React, { useState, useMemo } from 'react';
-import { AuditLog } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
+import { AuditLog } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { XCircleIcon, SearchIcon, CalendarIcon } from '../icons';
 // Fix: Added missing Badge import
-import { Badge } from '../ui/Badge';
+import { Badge } from '@/components/ui/Badge';
 
 const DiffModal: React.FC<{ details: { field: string; oldValue: string; newValue: string; }, onClose: () => void }> = ({ details, onClose }) => {
     return (

@@ -1,5 +1,5 @@
 
-import { Vendor, VendorStatus, TrekStatus, Customer, Cancellation, Trek, PremiumTier, Dispute, SupportTicket, WithdrawalRequest, Wallet, Coupon, AuditLog, ReviewSummary, Notification, Transaction } from '../types';
+import { Vendor, VendorStatus, TrekStatus, Customer, Cancellation, Trek, PremiumTier, Dispute, SupportTicket, WithdrawalRequest, Wallet, Coupon, AuditLog, ReviewSummary, Notification, Transaction } from '@/types/types';
 import { generateCancellationsForVendor } from './cancellationData';
 
 const generateTreks = (

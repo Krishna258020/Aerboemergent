@@ -1,11 +1,11 @@
 
 import React, { useState, useEffect } from 'react';
-import { Vendor, VendorStatus, AuditLog } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-import { Badge } from '../ui/Badge';
+import { Vendor, VendorStatus, AuditLog } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
+import { Badge } from '@/components/ui/Badge';
 import { EditIcon, BanIcon, PauseIcon, CheckCircleIcon, XCircleIcon, FileIcon, DownloadIcon } from '../icons';
-import { ToastType } from '../ui/Toast';
-import { getCredibilityBreakdown } from '../utils';
+import { ToastType } from '@/components/ui/Toast';
+import { getCredibilityBreakdown } from '@/utils/utils';
 
 interface ProfileSectionProps {
   vendor: Vendor;

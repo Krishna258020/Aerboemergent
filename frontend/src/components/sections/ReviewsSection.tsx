@@ -1,7 +1,7 @@
 
 import React, { useState, useMemo } from 'react';
-import { Vendor, ReviewSummary } from '../../types';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
+import { Vendor, ReviewSummary } from '@/types/types';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
 import { StarIcon, SearchIcon, EyeIcon, ListIcon, ArrowUpIcon, ArrowDownIcon } from '../icons';
 
 interface ReviewsSectionProps {

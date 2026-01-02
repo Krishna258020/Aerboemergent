@@ -1,12 +1,12 @@
 
 import React, { useState } from 'react';
-import { VendorsDashboard } from './components/VendorsDashboard';
-import { VendorProfile } from './components/VendorProfile';
-import { vendors as initialVendors } from './data/mockData';
-import { Vendor, VendorStatus } from './types';
-import { Header } from './components/Header';
-import { Toast, ToastType } from './components/ui/Toast';
-import { calculateCredibilityScore } from './components/utils';
+import { VendorsDashboard } from '@/components/VendorsDashboard';
+import { VendorProfile } from '@/components/VendorProfile';
+import { vendors as initialVendors } from '@/data/mockData';
+import { Vendor, VendorStatus } from '@/types/types';
+import { Header } from '@/components/Header';
+import { Toast, ToastType } from '@/components/ui/Toast';
+import { calculateCredibilityScore } from '@/components/utils';
 
 const App: React.FC = () => {
   const [currentView, setCurrentView] = useState<'dashboard'>('dashboard');
