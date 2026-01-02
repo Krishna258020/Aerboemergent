@@ -13,7 +13,7 @@ export const ReviewsSection: React.FC<ReviewsSectionProps> = ({ vendor }) => {
     const [ratingCategory, setRatingCategory] = useState<'All' | 'Excellent' | 'Good' | 'Average' | 'Poor'>('All');
     const [sortBy, setSortBy] = useState<'high' | 'low' | 'most'>('high');
 
-    const summaries = vendor.reviewSummaries || [];
+    const summaries = useMemo(() => vendor.reviewSummaries || [], [vendor.reviewSummaries]);
 
     const filteredSummaries = useMemo(() => {
         return summaries
