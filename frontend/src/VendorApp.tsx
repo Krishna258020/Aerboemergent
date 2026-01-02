@@ -8,7 +8,7 @@ import { Header } from '@/components/Header';
 import { Toast, ToastType } from '@/components/ui/Toast';
 import { calculateCredibilityScore } from '@/utils/utils';
 
-const App: React.FC = () => {
+const VendorApp: React.FC = () => {
   const [currentView, setCurrentView] = useState<'dashboard'>('dashboard');
   const [selectedVendor, setSelectedVendor] = useState<Vendor | null>(null);
   
